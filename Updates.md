@@ -1,5 +1,9 @@
 # Updates to the LBEM LoRa Battery Energy Monitor project
 
+<!-- ditronix-updates-introduction -->
+This page tracks updates to LBEM LoRa Battery Energy Monitor, including board revisions, releases and availability.
+<!-- /ditronix-updates-introduction -->
+
 [Back to the wiki home](Home)
 
 ## Latest updates
